@@ -2,4 +2,4 @@ The rationale behind this project was to allow a token-based access to the OGC s
 
 The overall architecture and where the TokenManager components fit in is showed in the following diagram:
 
-![TokenManager Architecture](https://drive.google.com/open?id=0B81qUlTeQYSVc1BtbnZRZFNMcUk)
+![TokenManager Architecture](https://github.com/boundlessssengupta/TokenManager/blob/master/doc/images/Slide02.png)
