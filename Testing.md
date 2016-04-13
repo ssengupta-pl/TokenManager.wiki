@@ -1,0 +1,1 @@
+Testing of the TokenManager services and validating that the OGC services were protected was performed with a client called Postman that is available as a Google Chrome plugin. The test cases are located [here](https://github.com/boundlessssengupta/TokenManager/tree/master/src/test/postman).
