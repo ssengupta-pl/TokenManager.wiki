@@ -2,8 +2,8 @@
 1. [Home](https://github.com/boundlessssengupta/TokenManager/wiki)
 1. [General Architecture](https://github.com/boundlessssengupta/TokenManager/wiki/General-Architecture)
 1. Workflows:
-    * Login  
-    * Accessing OGC services  
+    * [Login](https://github.com/boundlessssengupta/TokenManager/wiki/Login-process-and-token-generation)  
+    * [Accessing OGC services] (https://github.com/boundlessssengupta/TokenManager/wiki/Accessing-an-OGC-service-on-GeoServer)  
 1. TokenManager
-    * TokenManager services
-    * TokenManager administrative UI
+    * [TokenManager services] (https://github.com/boundlessssengupta/TokenManager/wiki/TokenManager-services)
+    * [TokenManager administrative UI] (https://github.com/boundlessssengupta/TokenManager/wiki/TokenManager-administrative-UI)
