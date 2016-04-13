@@ -4,4 +4,8 @@ A typical web application developed by USGS will interact with a server side app
 
 The proxy application is expected to coordinate the workflows related to the generation of the token once the user logs in and associating the token when an OGC service is invoked. These workflows are explained in more details elsewhere in the wiki.
 
-The TokenManager uses its own database to maintain the tokens generated and associate them with the usernames provided. The authorization rules governing which layers and services in GeoServer each user has access to is stored in a database maintained by GeoServer. The TokenManager provides a GUI interface that can be used to administer the tokens and also provides a RESTful API that can be used to perform the same administrative functions.
+The TokenManager uses its own database to maintain the tokens generated and associate them with the usernames provided. The authorization rules governing which layers and services in GeoServer each user has access to is stored in a database maintained by GeoServer. The information locations are shown in the diagram below:
+
+![Information locations](https://github.com/boundlessssengupta/TokenManager/blob/master/doc/images/Slide05.png)
+
+The TokenManager provides a GUI interface that can be used to administer the tokens and also provides a RESTful API that can be used to perform the same administrative functions.
