@@ -9,3 +9,5 @@ When an end-user logs in to a USGS web application, the server side component fo
     }  
 
 Once the proxy application receives the token, it stores the token in-memory for the duration of the end-user session.
+
+On logout, the proxy application should send a DELETE request to the TokenManager to delete the token.
