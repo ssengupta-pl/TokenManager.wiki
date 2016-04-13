@@ -1,0 +1,1 @@
+When a request for an OGC service is issued from the client application, the proxy application traps the requests and ensures that the end-user's token is attached to the request. The token is attached as the `authkey` parameter.
