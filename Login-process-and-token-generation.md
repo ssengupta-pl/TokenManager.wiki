@@ -1,3 +1,4 @@
+![Login process](https://github.com/boundlessssengupta/TokenManager/blob/master/doc/images/Slide03.png)
 
 When an end-user logs in to a USGS web application, the server side component for that application (the proxy application in our terminology) issues a request to the TokenManager component to generate a token. \[This request is in addition to the interactions with the USGS authentication system the proxy application is involved in.\] The following shows details of the request:
 
