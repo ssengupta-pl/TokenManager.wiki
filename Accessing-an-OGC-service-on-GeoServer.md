@@ -1,1 +1,7 @@
-When a request for an OGC service is issued from the client application, the proxy application traps the requests and ensures that the end-user's token is attached to the request. The token is attached as the `authkey` parameter.
+![Accessing an OGC service](https://github.com/boundlessssengupta/TokenManager/blob/master/doc/images/Slide04.png)
+
+When a request for an OGC service is issued from the client application, the proxy application traps the requests and ensures that the end-user's token is attached to the request. The token is attached as the `authkey` parameter. \[Alternatively, if the token is being stored in the front-end of the web application, then the front-end makes sure that the token is attached to the request.\]
+
+On receiving the OGC request, the `authkey` module in GeoServer first takes the token in the request and validates it against the TokenManager. If the TokenManager verifies that the token is valid, then it sends out the username associated with that token back to the `authkey` module.
+
+Since the data layers and OGC services are protected by username, the next security filter configured in GeoServer will take the username and try to determine the role associated with the username and from there which layers/services that layer has access to. Once that is successfully determined, the final step makes sure that the service requested for by the front-end matches up with the allowed permissions for that layer and service.
