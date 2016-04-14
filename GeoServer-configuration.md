@@ -5,4 +5,4 @@ GeoServer needs to be configured to ensure the following:
 
 The configurations are shown in the following diagram:
 
-[GeoServer configurations](https://github.com/boundlessssengupta/TokenManager/blob/master/doc/images/Slide08.png)
+![GeoServer configurations](https://github.com/boundlessssengupta/TokenManager/blob/master/doc/images/Slide08.png)
